@@ -1,4 +1,4 @@
-# tsdump3
+# studious
 
 Play2 + Slick / ScalikeJDBCを使ってWebアプリケーションを作成するハンズオンです。
 以下のURLで公開されています。
